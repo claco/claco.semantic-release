@@ -25,6 +25,11 @@
 ### Features
 
 * **api:** new feat ([d8d2bdf](https://github.com/claco/claco.semantic-release/commit/d8d2bdfc5b0780533224a1ba2e794c54505abc44))
+## [1.1.1](https://github.com/claco/claco.semantic-release/compare/v1.1.0...v1.1.1) (2025-12-21)
+
+### Bug Fixes
+
+* problem only in v1.1.x ([4e62f95](https://github.com/claco/claco.semantic-release/commit/4e62f956eef735093f6a88791e24139f482e8744))
 
 ## [1.1.0](https://github.com/claco/claco.semantic-release/compare/v1.0.1...v1.1.0) (2025-12-21)
 
