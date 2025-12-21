@@ -1,3 +1,9 @@
+## [2.1.0](https://github.com/claco/claco.semantic-release/compare/v2.0.1...v2.1.0) (2025-12-21)
+
+### Features
+
+* **auth:** add support ([e63aa99](https://github.com/claco/claco.semantic-release/commit/e63aa993d25d8955a7d8ab412313ab817f7cb8f6))
+
 ## [2.0.1](https://github.com/claco/claco.semantic-release/compare/v2.0.0...v2.0.1) (2025-12-21)
 
 ### Bug Fixes
