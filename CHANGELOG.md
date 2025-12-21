@@ -1,3 +1,9 @@
+## [2.1.2](https://github.com/claco/claco.semantic-release/compare/v2.1.1...v2.1.2) (2025-12-21)
+
+### Bug Fixes
+
+* problem only in v1.1.x ([4e62f95](https://github.com/claco/claco.semantic-release/commit/4e62f956eef735093f6a88791e24139f482e8744))
+
 ## [2.1.1](https://github.com/claco/claco.semantic-release/compare/v2.1.0...v2.1.1) (2025-12-21)
 
 ### Bug Fixes
