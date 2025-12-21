@@ -1,3 +1,13 @@
+## [2.0.0](https://github.com/claco/claco.semantic-release/compare/v1.0.1...v2.0.0) (2025-12-21)
+
+### ⚠ BREAKING CHANGES
+
+* **api:** new feat
+
+### Features
+
+* **api:** new feat ([d8d2bdf](https://github.com/claco/claco.semantic-release/commit/d8d2bdfc5b0780533224a1ba2e794c54505abc44))
+
 ## [1.0.1](https://github.com/claco/claco.semantic-release/compare/v1.0.0...v1.0.1) (2025-12-21)
 
 ### Bug Fixes
