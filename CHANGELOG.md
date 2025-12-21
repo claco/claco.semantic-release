@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/claco/claco.semantic-release/compare/v1.0.0...v1.0.1) (2025-12-21)
+
+### Bug Fixes
+
+* fixing README.md ([36458bb](https://github.com/claco/claco.semantic-release/commit/36458bb3767a11f70bdfb703c1fcb27dce57caae))
+
 ## 1.0.0 (2025-12-21)
 
 ### Features
